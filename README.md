@@ -37,9 +37,11 @@ are accepted.
 Basic-CI-Pipeline/
 ├── src/
 │   ├── __init__.py
+│   ├── calculator.py
 │   └── lambda_function.py
 ├── tests/
 │   ├── __init__.py
+│   ├── test_calculator.py
 │   └── test_lambda_function.py
 ├── templates/
 │   └── template.yaml
@@ -56,6 +58,11 @@ Basic-CI-Pipeline/
 - `src/lambda_function.py` contains `lambda_handler`, which returns a greeting
   for the supplied event name or `Hello, Guest!` when the name is absent or
   empty.
+- `src/calculator.py` provides addition, subtraction, multiplication, and
+  division for integers and floating-point numbers; division by zero raises
+  `ZeroDivisionError`.
+- `tests/test_calculator.py` checks each calculator operation with regular,
+  negative, fractional, and zero inputs, including division by zero.
 - `tests/test_lambda_function.py` tests the greeting and HTTP-style status
   code. The tests do not require AWS credentials or an AWS account.
 - `templates/template.yaml` describes a Lambda function, its least-privilege
