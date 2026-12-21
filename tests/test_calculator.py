@@ -8,7 +8,7 @@ from src.calculator import add, divide, multiply, subtract
     [(2, 3, 5), (-2, -3, -5), (1.5, 2.5, 4.0)],
 )
 def test_add(left: int | float, right: int | float, expected: int | float) -> None:
-        assert add(left, right) == expected
+    assert add(left, right) == expected
 
 
 @pytest.mark.parametrize(
