@@ -6,13 +6,13 @@ on:
     branches:
       - main
       - ci-testing
+
   pull_request:
     branches:
       - main
 
 permissions:
   contents: read
-  id-token: write
 
 jobs:
   validate:
@@ -61,6 +61,10 @@ jobs:
         with:
           role-to-assume: arn:aws:iam::698747721814:role/GitHubActions-S3-Lambda-Invoke-Role
           aws-region: ap-south-1
+          debug-logging: true
+
+      - name: Verify AWS identity
+        run: aws sts get-caller-identity
 
       - name: Invoke Lambda to archive code
         run: |
