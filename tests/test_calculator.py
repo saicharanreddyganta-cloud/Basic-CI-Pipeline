@@ -1,3 +1,5 @@
+"""Tests for the calculator module."""
+
 import pytest
 
 from src.calculator import add, divide, multiply, subtract
