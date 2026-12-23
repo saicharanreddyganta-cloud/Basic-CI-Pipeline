@@ -5,7 +5,7 @@ continuous integration (CI) pipeline. The pipeline checks Python formatting,
 linting, unit tests, and an AWS CloudFormation template on pushes and pull
 requests targeting `main`. It validates changes only; it does not deploy to AWS.
 
-## Problem statement
+## Problem statement:---
 
 Code changes can introduce formatting problems, lint errors, failing behavior,
 or invalid infrastructure templates. Catching these issues manually is
