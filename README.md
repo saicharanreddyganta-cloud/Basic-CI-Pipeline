@@ -12,7 +12,7 @@ or invalid infrastructure templates. Catching these issues manually is
 inconsistent. This project runs repeatable checks automatically before changes
 are accepted.
 
-## Project objectives
+## Project objectives:---
 
 - Keep the Lambda application, tests, infrastructure template, and CI workflow
   organized in one repository.
